@@ -288,6 +288,7 @@ There are many kinds of AutoML, including:
 - [automl-gs](https://github.com/minimaxir/automl-gs): Provide an input CSV and a target field to predict, generate a model + code to run it
 - [SMAC](https://github.com/automl/SMAC3): Sequential Model-based Algorithm Configuration
 - [Hyperopt-sklearn](https://github.com/hyperopt/hyperopt-sklearn): hyper-parameter optimization for sklearn
+- [sklearn-genetic-opt](https://github.com/rodrigo-arenas/Sklearn-genetic-opt): hyperparameter tuning and feature selection for scikit-learn models with evolutionary algorithms
 - [Spearmint](https://github.com/HIPS/Spearmint): a software package to perform Bayesian optimization
 - [TPOT](http://automl.info/tpot/): one of the very first AutoML methods and open-source software packages 
 - [MOE](https://github.com/Yelp/MOE): a global, black box optimization engine for real world metric optimization by Yelp
