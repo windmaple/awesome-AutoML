@@ -31,6 +31,7 @@ There are many kinds of AutoML, including:
 ### Neural Architecture Search
 - [Model Carving: Training Transformers That Optimize Their Own Topology](https://arxiv.org/abs/2611.27962) (Zheng and Sharma 2026) - [code](https://github.com/KadenZheng/model-carving)
 - [utoResearch-RL: Perpetual Self-Evaluating Reinforcement Learning Agents for Autonomous Neural Architecture Discovery](https://arxiv.org/pdf/2603.07300) (Jain et al. 2026)
+- [RF-DETR: Neural Architecture Search for Real-Time Detection Transformers](https://arxiv.org/abs/2511.09554) (Robinson et al. 2026) - [code](https://github.com/roboflow/rf-detr)
 - [AlphaGo Moment for Model Architecture Discovery](https://arxiv.org/abs/2507.18074) (Ling et al. 2025)
 - [LayerNAS: Neural Architecture Search in Polynomial Complexity](https://arxiv.org/abs/2304.11517) (Fan et al. 2023)
 - [EvoPrompting: Language Models for Code-Level Neural Architecture Search](https://arxiv.org/abs/2302.14838) (Chen et al. 2023)
@@ -250,6 +251,9 @@ There are many kinds of AutoML, including:
 - [Archon: An Architecture Search Framework for Inference-Time Techniques](https://arxiv.org/abs/2409.15254) (Saad-Falcon et al. 2024)
 - [LLaMA-NAS: Efficient Neural Architecture Search for Large Language Models](https://arxiv.org/abs/2405.18377) (Sarah et al. 2024)
 - [15 times Faster than Llama 2: Introducing DeciLM – NAS-Generated LLM with Variable GQA](https://deci.ai/blog/decilm-15-times-faster-than-llama2-nas-generated-llm-with-variable-gqa/) (Deci Research 2023)
+
+### Weight space programming
+- [Theta: A Foundation Model of Neural Networks](https://weightspacelabs.ai/theta/) (Knyazev et al. 2026)
 
 ## Tools and projects
 - [AutoXGBoost](https://github.com/esploro-group/autoxgb): AutoML for financial tabular data built around XGBoost, with walk-forward validation, credit and fraud templates, SHAP explanations and model cards
