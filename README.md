@@ -252,6 +252,7 @@ There are many kinds of AutoML, including:
 - [15 times Faster than Llama 2: Introducing DeciLM – NAS-Generated LLM with Variable GQA](https://deci.ai/blog/decilm-15-times-faster-than-llama2-nas-generated-llm-with-variable-gqa/) (Deci Research 2023)
 
 ## Tools and projects
+- [AutoXGBoost](https://github.com/esploro-group/autoxgb): AutoML for financial tabular data built around XGBoost, with walk-forward validation, credit and fraud templates, SHAP explanations and model cards
 - [Karpathy's autosearch](https://github.com/karpathy/autoresearch): use coding agents to optimize nanochat training
 - [Google DeepMind Simply](https://github.com/google-deepmind/simply): Minimal Code for Frontier LLM Research in JAX
 - [Falcon](https://github.com/OKUA1/falcon): A Lightweight AutoML Library
