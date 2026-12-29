@@ -256,6 +256,7 @@ There are many kinds of AutoML, including:
 - [Theta: A Foundation Model of Neural Networks](https://weightspacelabs.ai/theta/) (Knyazev et al. 2026)
 
 ## Tools and projects
+- [ParleML](https://parleml.com): a free AutoML platform, including commercial use, built to be driven by AI agents; measured feature engineering and model interpretation, in one Docker container on your own machine
 - [AutoXGBoost](https://github.com/esploro-group/autoxgb): AutoML for financial tabular data built around XGBoost, with walk-forward validation, credit and fraud templates, SHAP explanations and model cards
 - [Karpathy's autosearch](https://github.com/karpathy/autoresearch): use coding agents to optimize nanochat training
 - [Google DeepMind Simply](https://github.com/google-deepmind/simply): Minimal Code for Frontier LLM Research in JAX
