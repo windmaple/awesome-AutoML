@@ -254,6 +254,7 @@ There are many kinds of AutoML, including:
 
 ### Weight space programming
 - [Theta: A Foundation Model of Neural Networks](https://weightspacelabs.ai/theta/) (Knyazev et al. 2026)
+- [Weight-Space Model Pruning](https://arxiv.org/abs/2612.32566) (Fadnavis et al. 2026)
 
 ## Tools and projects
 - [ParleML](https://parleml.com): a free AutoML platform, including commercial use, built to be driven by AI agents; measured feature engineering and model interpretation, in one Docker container on your own machine
