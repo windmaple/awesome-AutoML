@@ -254,6 +254,7 @@ There are many kinds of AutoML, including:
 
 ### Weight space programming
 - [Theta: A Foundation Model of Neural Networks](https://weightspacelabs.ai/theta/) (Knyazev et al. 2026)
+- [Weight-Space Model Pruning](https://arxiv.org/abs/2612.32566) (Fadnavis et al. 2026)
 
 ## Tools and projects
 - [AutoXGBoost](https://github.com/esploro-group/autoxgb): AutoML for financial tabular data built around XGBoost, with walk-forward validation, credit and fraud templates, SHAP explanations and model cards
